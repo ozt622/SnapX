@@ -1,0 +1,50 @@
+# Build output
+build/
+out/
+*.exe
+*.dll
+*.a
+*.obj
+*.o
+moc_*.cpp
+qrc_*.cpp
+
+# IDE
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln
+*.vcxproj*
+CMakeUserPresets.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Virtual environment / bundled Python
+.venv/
+python_service/python/
+
+# EasyOCR models (large binary files)
+python_service/models/
+
+# Deploy outputs
+deploy/SnapX/
+deploy/*.zip
+
+# Qt autogen
+*_autogen/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Env files
+.env
+.env.local
